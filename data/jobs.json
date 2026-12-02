@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:49+01:00",
+  "updated": "2026-12-02T09:48+01:00",
   "jobs": [
     {
       "id": "4478694251",
@@ -362,6 +362,39 @@
       "url": "https://www.linkedin.com/jobs/view/4496036025/",
       "date_found": "2026-11-29",
       "search_location": "Copenhagen Metropolitan Area",
+      "notes": ""
+    },
+    {
+      "id": "4495988368",
+      "title": "Senior Product Owner",
+      "company": "WirelessCar",
+      "location": "Gothenburg",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4495988368/",
+      "date_found": "2026-12-01",
+      "search_location": "Greater Gothenburg Metropolitan Area",
+      "notes": ""
+    },
+    {
+      "id": "4496371055",
+      "title": "Produktägare till Lösningsutveckling",
+      "company": "Västra Götalandsregionen",
+      "location": "Gothenburg",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4496371055/",
+      "date_found": "2026-12-01",
+      "search_location": "Greater Gothenburg Metropolitan Area",
+      "notes": ""
+    },
+    {
+      "id": "4495923851",
+      "title": "Product Manager",
+      "company": "Telavox",
+      "location": "Malmo",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4495923851/",
+      "date_found": "2026-12-01",
+      "search_location": "Greater Gothenburg Metropolitan Area",
       "notes": ""
     }
   ]
