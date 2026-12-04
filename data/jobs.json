@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:49+01:00",
+  "updated": "2026-12-04T09:48+01:00",
   "jobs": [
     {
       "id": "4478694251",
@@ -428,6 +428,39 @@
       "url": "https://www.linkedin.com/jobs/view/4496327515/",
       "date_found": "2026-12-01",
       "search_location": "Greater Gothenburg Metropolitan Area",
+      "notes": ""
+    },
+    {
+      "id": "4495408179",
+      "title": "Product Owner - Automotive",
+      "company": "ALTEN",
+      "location": "Gothenburg",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4495408179/",
+      "date_found": "2026-12-03",
+      "search_location": "Greater Gothenburg Metropolitan Area",
+      "notes": "Easy Apply"
+    },
+    {
+      "id": "4494891282",
+      "title": "Technology Product Manager for Retail",
+      "company": "Louis Nielsen",
+      "location": "Copenhagen",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4494891282/",
+      "date_found": "2026-12-03",
+      "search_location": "Greater Copenhagen",
+      "notes": ""
+    },
+    {
+      "id": "4495185143",
+      "title": "Product Owner",
+      "company": "Experian",
+      "location": "Copenhagen Municipality",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4495185143/",
+      "date_found": "2026-12-03",
+      "search_location": "Greater Copenhagen",
       "notes": ""
     }
   ]
