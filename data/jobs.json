@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:48+01:00",
+  "updated": "2026-12-05T11:31+01:00",
   "jobs": [
     {
       "id": "4478694251",
@@ -461,6 +461,39 @@
       "url": "https://www.linkedin.com/jobs/view/4495185143/",
       "date_found": "2026-12-03",
       "search_location": "Greater Copenhagen",
+      "notes": ""
+    },
+    {
+      "id": "4496981010",
+      "title": "AI Product Manager – Agentic AI",
+      "company": "Aurora Engineering AB",
+      "location": "Gothenburg",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4496981010/",
+      "date_found": "2026-12-04",
+      "search_location": "Greater Gothenburg Metropolitan Area",
+      "notes": ""
+    },
+    {
+      "id": "4489206860",
+      "title": "Senior Product Manager",
+      "company": "Zensai",
+      "location": "Copenhagen",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4489206860/",
+      "date_found": "2026-12-04",
+      "search_location": "Greater Gothenburg Metropolitan Area",
+      "notes": ""
+    },
+    {
+      "id": "4489024579",
+      "title": "Global Product Manager",
+      "company": "Dentsply Sirona",
+      "location": "Mölndal",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4489024579/",
+      "date_found": "2026-12-05",
+      "search_location": "Greater Gothenburg Metropolitan Area",
       "notes": ""
     }
   ]
