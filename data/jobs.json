@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:48+01:00",
+  "updated": "2026-12-11T09:50+01:00",
   "jobs": [
     {
       "id": "4478694251",
@@ -671,6 +671,39 @@
       "date_found": "2026-12-09",
       "search_location": "Copenhagen Metropolitan Area",
       "notes": ""
+    },
+    {
+      "id": "4500261143",
+      "title": "Product Manager",
+      "company": "Queue-it",
+      "location": "Copenhagen Municipality",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4500261143/",
+      "date_found": "2026-12-10",
+      "search_location": "",
+      "notes": ""
+    },
+    {
+      "id": "4499357536",
+      "title": "IT Product Owner for Product Supply",
+      "company": "Ascendis Pharma",
+      "location": "Gentofte Municipality",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4499357536/",
+      "date_found": "2026-12-10",
+      "search_location": "",
+      "notes": "Easy Apply"
+    },
+    {
+      "id": "4500242573",
+      "title": "Technical Product Manager",
+      "company": "Qvantum Sverige",
+      "location": "Åstorp",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4500242573/",
+      "date_found": "2026-12-10",
+      "search_location": "",
+      "notes": "Easy Apply"
     }
   ]
 }
