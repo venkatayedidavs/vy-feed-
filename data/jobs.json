@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:50+01:00",
+  "updated": "2026-12-17T09:50+01:00",
   "jobs": [
     {
       "id": "4478694251",
@@ -891,6 +891,39 @@
       "date_found": "2026-12-15",
       "search_location": "",
       "notes": "Remote shown in title; added by hand"
+    },
+    {
+      "id": "4501484878",
+      "title": "Principal Global Product Manager Wiring Devices Europe",
+      "company": "Schneider Electric",
+      "location": "Helsingborg",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4501484878/",
+      "date_found": "2026-12-16",
+      "search_location": "",
+      "notes": ""
+    },
+    {
+      "id": "4500386778",
+      "title": "Product Manager",
+      "company": "Aura Recruit Ltd.",
+      "location": "Copenhagen Metropolitan Area",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4500386778/",
+      "date_found": "2026-12-16",
+      "search_location": "",
+      "notes": "Easy Apply"
+    },
+    {
+      "id": "4500707382",
+      "title": "Lead Product Manager for DR's digitale nyhedsprodukter",
+      "company": "DR - Danmarks Radio",
+      "location": "Copenhagen Municipality",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4500707382/",
+      "date_found": "2026-12-16",
+      "search_location": "",
+      "notes": ""
     }
   ]
 }
