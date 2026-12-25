@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:50+01:00",
+  "updated": "2026-12-25T09:51+01:00",
   "jobs": [
     {
       "id": "4478694251",
@@ -1320,6 +1320,105 @@
       "date_found": "2026-12-23",
       "search_location": "",
       "notes": ""
+    },
+    {
+      "id": "4494127231",
+      "title": "Digital Product Owner",
+      "company": "Volvo Group",
+      "location": "Gothenburg",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4494127231/",
+      "date_found": "2026-12-24",
+      "search_location": "",
+      "notes": ""
+    },
+    {
+      "id": "4503586932",
+      "title": "Global Product Manager for RTO",
+      "company": "ABB",
+      "location": "Malmo",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4503586932/",
+      "date_found": "2026-12-24",
+      "search_location": "",
+      "notes": ""
+    },
+    {
+      "id": "4503590375",
+      "title": "Senior Product Owner",
+      "company": "DELTACLASS TECHNOLOGY SOLUTIONS LIMITED",
+      "location": "Helsingborg",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4503590375/",
+      "date_found": "2026-12-24",
+      "search_location": "",
+      "notes": "Easy Apply"
+    },
+    {
+      "id": "4495165952",
+      "title": "Product Owner - Tieto Caretech (m/f/d)",
+      "company": "Tieto",
+      "location": "Malmo",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4495165952/",
+      "date_found": "2026-12-24",
+      "search_location": "",
+      "notes": ""
+    },
+    {
+      "id": "4505960744",
+      "title": "Product Manager",
+      "company": "Spirii",
+      "location": "Copenhagen",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4505960744/",
+      "date_found": "2026-12-24",
+      "search_location": "",
+      "notes": ""
+    },
+    {
+      "id": "4505953934",
+      "title": "Senior Product Manager",
+      "company": "TimeLog",
+      "location": "Frederiksberg Municipality",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4505953934/",
+      "date_found": "2026-12-24",
+      "search_location": "",
+      "notes": ""
+    },
+    {
+      "id": "4505613242",
+      "title": "Product Owner til E-nettets driftplatform",
+      "company": "E-nettet",
+      "location": "Copenhagen",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4505613242/",
+      "date_found": "2026-12-24",
+      "search_location": "",
+      "notes": ""
+    },
+    {
+      "id": "4505427705",
+      "title": "Product Owner - Corporate Actions",
+      "company": "BEC Financial Technologies",
+      "location": "Copenhagen",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4505427705/",
+      "date_found": "2026-12-24",
+      "search_location": "",
+      "notes": ""
+    },
+    {
+      "id": "4489145551",
+      "title": "Senior Product Manager, App o11y | Sweden | Remote",
+      "company": "Grafana Labs",
+      "location": "Stockholm",
+      "workplace": "Remote",
+      "url": "https://www.linkedin.com/jobs/view/4489145551/",
+      "date_found": "2026-12-24",
+      "search_location": "",
+      "notes": "Remote shown in title; added by hand"
     }
   ]
 }
