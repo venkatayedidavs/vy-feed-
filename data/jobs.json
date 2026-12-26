@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:51+01:00",
+  "updated": "2026-12-26T09:50+01:00",
   "jobs": [
     {
       "id": "4478694251",
@@ -1419,6 +1419,17 @@
       "date_found": "2026-12-24",
       "search_location": "",
       "notes": "Remote shown in title; added by hand"
+    },
+    {
+      "id": "4472003312",
+      "title": "Product Manager – BIM, 3D and visualization",
+      "company": "Dalux",
+      "location": "Copenhagen Municipality",
+      "workplace": "",
+      "url": "https://www.linkedin.com/jobs/view/4472003312/",
+      "date_found": "2026-12-25",
+      "search_location": "",
+      "notes": ""
     }
   ]
 }
